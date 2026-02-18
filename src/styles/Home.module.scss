@@ -1,0 +1,108 @@
+.wrapper {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  overflow: hidden;
+  flex-direction: column;
+  background: #f8fafc;
+}
+
+/* ===== HEADER ===== */
+.header {
+  padding: 12px 20px;
+  background: #1e3a8a; // 👈 mesma cor do botão
+  color: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+
+  h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+  }
+
+  input {
+    color: #fff;
+  }
+}
+/* ===== CONTEÚDO ===== */
+.content {
+  flex: 1;
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  overflow: hidden;
+}
+
+/* ===== ÁREA DA IMAGEM ===== */
+.imageArea {
+  flex: 1;
+  background: #fff;
+  border-radius: 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 200px;
+
+  img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+  }
+
+  span {
+    color: #999;
+  }
+}
+
+/* ===== TEXTO OCR ===== */
+.textArea {
+  flex: 1;
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px;
+
+  overflow-y: auto;   // 👈 scroll só aqui
+  overflow-x: hidden; // 👈 remove barra lateral
+
+  pre {
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+}
+
+.loading {
+  font-weight: bold;
+  color: #0070f3;
+}
+.copyButton {
+  margin-bottom: 12px;
+  padding: 8px 14px;
+
+  background: #1e3a8a;
+  color: #ffffff;
+
+  border: none;
+  border-radius: 6px;
+
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+
+  transition: background 0.2s ease, transform 0.1s ease;
+
+  &:hover {
+    background: #1d4ed8;
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
